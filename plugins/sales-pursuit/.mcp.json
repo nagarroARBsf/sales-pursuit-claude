@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "apify": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=data-slayer/linkedin-profile-scraper,andok/google-news-scraper,storage&telemetry-enabled=false"
+    }
+  }
+}

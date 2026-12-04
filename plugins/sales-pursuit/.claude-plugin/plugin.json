@@ -1,0 +1,8 @@
+{
+  "name": "sales-pursuit",
+  "version": "0.1.0",
+  "description": "Sales Pursuit: daily briefing, account research, call prep, pipeline review, forecasting, lead import and record enrichment, working on your own Salesforce org through the Salesforce Hosted MCP connector and on your own Apify account.",
+  "author": { "name": "Nagarro" },
+  "license": "Proprietary",
+  "keywords": ["sales", "salesforce", "crm", "pipeline", "lead-enrichment", "apify"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "sales-pursuit",
+  "owner": { "name": "Nagarro" },
+  "metadata": { "description": "Sales Pursuit for Claude: Salesforce-connected sales skills for reps." },
+  "plugins": [
+    {
+      "name": "sales-pursuit",
+      "source": "./plugins/sales-pursuit",
+      "description": "Daily briefing, account research, call prep, pipeline review, forecasting, lead import and enrichment on your own Salesforce org."
+    }
+  ]
+}
